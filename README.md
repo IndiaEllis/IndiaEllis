@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi everyone, I'm IndiaEllis 🎮
 
-<!--
-**IndiaEllis/IndiaEllis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer · learning Italian
 
-Here are some ideas to get you started:
+> Mobile developer | Lua. Collecting side projects. Into blogging and kernel hacking. Learning Thai.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- self-hosting
+- CLI design
+- distributed systems
+- Loves espresso
+- Will happily debate editor themes
+- 🔨 Building a small CLI tool
+- 📍 Around Manila, Philippines
+- 📍 Based in Manila, Philippines
+- 🔭 Currently building a weekend experiment
